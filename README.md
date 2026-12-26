@@ -24,4 +24,4 @@ The code for these is private. Each link is a short case study: problem, decisio
 
 #### Stack
 
-TypeScript · Python · PHP · SQL · React · Next.js · Node.js · FastAPI · Laravel · PostgreSQL · Redis · AWS · Claude and OpenAI APIs
+TypeScript · JavaScript · PHP · SQL · React · Next.js · Node.js · Laravel · PostgreSQL · Redis · AWS · Claude and OpenAI APIs
